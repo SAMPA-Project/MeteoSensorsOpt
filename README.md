@@ -191,6 +191,12 @@ algorithm, that the hexagonal D_ref spreads the sensors further than D_ref = D_m
 
 If you use SensorsOpt, please cite:
 
+**APA**
+
+Lukač, N., Kavran, D., Ferk Ovčjak, M., & Bizjak, M. (2024). Genetic algorithm for optimizing meteorological sensors placement using airborne LiDAR data. In *2024 IEEE 24th International Symposium on Computational Intelligence and Informatics (CINTI)* (pp. 197–202). IEEE. https://doi.org/10.1109/CINTI63048.2024.10830842
+
+**BibTeX**
+
 ```bibtex
 @inproceedings{lukac2024sensors,
   author    = {Luka{\v{c}}, Niko and Kavran, Domen and Ferk Ov{\v{c}}jak, Monika and Bizjak, Marko},
